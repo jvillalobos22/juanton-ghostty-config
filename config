@@ -1,0 +1,20 @@
+command = /bin/zsh
+
+font-family = Hack Nerd Font Mono
+font-size = 18
+background-opacity = 1
+# theme = Argonaut
+theme = Synthwave
+# theme = adventure
+# theme = catppuccin mocha
+# theme = github dark
+# theme = gitlab dark grey
+# theme = nocturnal winter
+# theme = nvim dark
+
+keybind = global:super+shift+semicolon=toggle_quick_terminal
+window-save-state = always
+window-padding-x = 8
+window-padding-y = 4
+adjust-cell-height = 4
+scrollback-limit = 100000
